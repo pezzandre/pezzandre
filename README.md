@@ -13,13 +13,7 @@
 
 <p align="center">
   <a href="https://github.com/USERNAME">
-    <img src="https://komarev.com/ghpvc/?username=USERNAME&label=Profile%20Views&color=0e75b6&style=flat-square" alt="Profile Views" />
-  </a>
-  <a href="https://www.linkedin.com/in/USERNAME-LINKEDIN/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:TUA@EMAIL.CH">
-    <img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://komarev.com/ghpvc/?username=pezzandre&label=Profile%20Views&color=0e75b6&style=flat-square" alt="Profile Views" />
   </a>
 </p>
 
